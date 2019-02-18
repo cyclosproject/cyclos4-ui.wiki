@@ -1,0 +1,7 @@
+To reuse common logic, we have defined a set of components which are extended by others, each providing some functionality, such as:
+
+- `BaseComponent`: This component receives the Angular Injector on the constructor, and gets from it several shared services which are used across the application, defining them as public fields. This way, subclasses can use them directly both in the component class and in the template. Also has logic to register subscriptions that are automatically unsubscribed when the component is destroyed;
+- `BasePageComponent`: Common class for components that represent a 'page', that is, displayed in the Angular `<router-outlet>`. This is a generic class, parameterized with the data type fetched on initialization. It also knows which `menu` this page represents;
+- `BaseSearchPageComponent`: Common class for components that represent a search page. A search page generally has a filter, and display results with a given type. Both the data type fetched upon initialization and the type of the displayed results are generic parameters. Subclasses must implement the `getFormControlNames()` method to return the names of the filter fields and `doSearch(formValue)` to return the observable with the HTTP response of the call;
+- `BaseControlComponent`: Superclass for components that represent a widget displayed in a form, used for data input;
+- `BaseFormFieldComponent`: Superclass for widgets displayed in a form with a label and a field.
