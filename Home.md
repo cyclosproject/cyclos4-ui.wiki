@@ -1,4 +1,4 @@
-The Cyclos 4 user interface is built with [Angular](https://angular.io/) and [Bootstrap](https://getbootstrap.com), using the [ngx-bootstrap](https://valor-software.com/ngx-bootstrap/) integration library.
+The Cyclos 4 user interface is built with [Angular](https://angular.io/) and [Bootstrap](https://getbootstrap.com), using the [ngx-bootstrap](https://valor-software.com/ngx-bootstrap/) integration library. Some advanced Angular concepts are used across the application, so it is advised for readers to have a good look on the Angular documentation.
 
 We strive to follow the Angular best practices and [style guide](https://angular.io/guide/styleguide), except for the `app-` prefix on all component selectors. So, if you need to customize the application, like adding new custom functionality, implement some missing functionality, etc, it should be a straight forward process: fork the repository, add the Angular components / modules and declare them in the existing Angular modules.
 
