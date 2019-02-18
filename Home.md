@@ -6,4 +6,5 @@ The aspect we don't use from Angular is the application translation (i18n). Usin
 
 Below are several aspects of the application to take into account when developing additional functionality:
 
-* [Angular modules](https://github.com/cyclosproject/cyclos4-ui/wiki/Angular-modules)
+- [Project structure](https://github.com/cyclosproject/cyclos4-ui/wiki/Project-structure)
+- [Angular modules](https://github.com/cyclosproject/cyclos4-ui/wiki/Angular-modules)
