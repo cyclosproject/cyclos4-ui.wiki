@@ -8,3 +8,4 @@ Below are several aspects of the application to take into account when developin
 
 - [Project structure](https://github.com/cyclosproject/cyclos4-ui/wiki/Project-structure)
 - [Angular modules](https://github.com/cyclosproject/cyclos4-ui/wiki/Angular-modules)
+- [Base component hierarchy](https://github.com/cyclosproject/cyclos4-ui/wiki/Base-component-hierarchy)
