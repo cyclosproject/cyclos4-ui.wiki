@@ -16,5 +16,5 @@ The project is comprised of the following root folders:
   - `environments`: Contains the main `configuration.ts` file, in which crucial aspects of the application are configured;
   - `icons`: Contains SVG files which are used as icons. Their content is inlined in the final application;
   - `images`: Contains images used on the application, and, important, the `logo.png` file which is included in the top bar;
-  - `locale`: Contains the JSON files used to translate the application;
+  - `i18n`: Contains the JSON files used to translate the application;
   - `openapi`: Contains the Cyclos API descriptor file in the OpenAPI 3 format.
