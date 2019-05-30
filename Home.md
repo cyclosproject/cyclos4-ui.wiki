@@ -8,6 +8,8 @@ We strive to follow the Angular best practices and [style guide](https://angular
 
 - All components use `changeDetection` = `OnPush`. This prevents extra CPU power to be used on pages to check whether a component state has changed. As such, whenever a component field is displayed in the template, it either must be affected by a browser event (click, change, etc), be in an `Observable` / `Subject` / `BehaviorSubject` field and used in conjunction with the async pipe (example: `{{ title$ | async }}`). Such variables, by convention, ends with a `$`;
 
+- Angular forms: we opt-in to use reactive forms instead of template-driven because we can have more control and allow us managing those complicated cases we faced.
+
 ## Other application aspects
 
 Below are several aspects of the application to take into account when developing additional functionality:
