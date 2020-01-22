@@ -11,12 +11,14 @@ The project is comprised of the following root folders:
     - `login`: The login module, containing the login page, as well as other related features, such as the forgot password, changing an expired login password and accept pending agreements before using the application;
     - `marketplace`: The marketplace module, containing functionality related to advertisements;
     - `operations`: The custom operations module, containing functionality to run operations;
+    - `personal`: The module containing functionality over the own user;
     - `records`: The user / system records module, containing functionality related to  search, view / edit records; 
     - `shared`: The shared module, containing all components, directives and pipes which are reused on the application;
     - `users`: The users module, containing functionality related to user search, view / edit profile, registration and contacts.
   - `content`: Contains some static content pages used in the examples provided for the guests home page and a dashboard item showing a fake event list;
   - `environments`: Contains the main `configuration.ts` file, in which crucial aspects of the application are configured;
+  - `i18n`: Contains the JSON files used to translate the application;
   - `icons`: Contains SVG files which are used as icons. Their content is inlined in the final application;
   - `images`: Contains images used on the application, and, important, the `logo.png` file which is included in the top bar;
-  - `i18n`: Contains the JSON files used to translate the application;
   - `openapi`: Contains the Cyclos API descriptor file in the OpenAPI 3 format.
+  - `styles`: Contains the Sass definitions imported from `styles.scss`
