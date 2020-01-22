@@ -7,9 +7,9 @@ The project is comprised of the following root folders:
     - `content`: Components for presenting customized content;
     - `core`: The core module, containing all shared services and the components used on the top-level application layout;
     - `home`: The home module, containing the components presented on the home and dashboard pages;
+    - `i18n`: Generated folder, containing the output of the [ng-translation-gen](https://github.com/cyclosproject/ng-translation-gen) execution. This folder is excluded from git, as it is generated;
     - `login`: The login module, containing the login page, as well as other related features, such as the forgot password, changing an expired login password and accept pending agreements before using the application;
     - `marketplace`: The marketplace module, containing functionality related to advertisements;
-    - `i18n`: Generated folder, containing the output of the [ng-translation-gen](https://github.com/cyclosproject/ng-translation-gen) execution. This folder is excluded from git, as it is generated;
     - `operations`: The custom operations module, containing functionality to run operations;
     - `records`: The user / system records module, containing functionality related to  search, view / edit records; 
     - `shared`: The shared module, containing all components, directives and pipes which are reused on the application;
