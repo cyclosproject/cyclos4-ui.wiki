@@ -20,5 +20,5 @@ The project is comprised of the following root folders:
   - `i18n`: Contains the JSON files used to translate the application;
   - `icons`: Contains SVG files which are used as icons. Their content is inlined in the final application;
   - `images`: Contains images used on the application, and, important, the `logo.png` file which is included in the top bar;
-  - `openapi`: Contains the Cyclos API descriptor file in the OpenAPI 3 format.
-  - `styles`: Contains the Sass definitions imported from `styles.scss`
+  - `openapi`: Contains the Cyclos API descriptor file in the OpenAPI 3 format;
+  - `styles`: Contains the Sass definitions imported from `styles.scss`.
