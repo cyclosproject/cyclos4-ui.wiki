@@ -10,6 +10,11 @@ We strive to follow the Angular best practices and [style guide](https://angular
 
 - Angular forms: we opt-in to use reactive forms instead of template-driven because we can have more control and allow us managing those complicated cases we faced.
 
+- Starting with cyclos4-ui version 3 and Cyclos 4.14, the frontend will be bundled in Cyclos. This means that clients will no longer need to deploy the frontend separatedly. There are some interesting consequences, such as:
+    - The theme can be customized in Cyclos. For this, is compiled on runtime by Cyclos using SASS.
+      This prevents us to use component styles, because such files are processed by the Angular compiler and injected directly on
+      the index page. Instead, the component styles, if any, must be placed in a proper file in the `src/styles` folder.
+
 ## Other application aspects
 
 Below are several aspects of the application to take into account when developing additional functionality:
